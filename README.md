@@ -40,7 +40,7 @@ I'm passionate about **Maths**, **Biology**, **Physics**, and **Technology**, wh
   
 <tr>
 <td align="left"><b> Background</b></td> 
-<td align="left">Biomedical Engineering</td>
+<td align="left"></td>
 </tr>
 
 <tr>
