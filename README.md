@@ -334,7 +334,7 @@ I'm passionate about **Maths**, **Biology**, **Physics**, and **Technology**, wh
 <img src="https://raw.githubusercontent.com/ricardoferreirax/ricardoferreirax/main/ft_irc.png" width="220">
 </a><br>
 <b>ft_irc</b><br>
-<img src="https://img.shields.io/badge/42_Grade-125%2F125-lightgrey?style=for-the-badge"><br>
+<img src="https://img.shields.io/badge/42_Grade-125%2F125-brightgreen?style=for-the-badge"><br>
 <sub>IRC Server</sub>
 </td>
 
