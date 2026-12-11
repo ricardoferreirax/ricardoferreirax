@@ -325,7 +325,7 @@ I'm passionate about **Maths**, **Biology**, **Physics**, and **Technology**, wh
 <img src="https://raw.githubusercontent.com/ricardoferreirax/ricardoferreirax/main/cpp05-09.png" width="220">
 </a><br>
 <b>CPP Modules 05–09</b><br>
-<img src="https://img.shields.io/badge/42_Grade---%2F100-lightgrey?style=for-the-badge"><br>
+<img src="https://img.shields.io/badge/42_Grade-100%2F100-brightgreen?style=for-the-badge"><br>
 <sub>Advanced C++</sub>
 </td>
 
