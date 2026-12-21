@@ -295,6 +295,7 @@ I'm passionate about **Maths**, **Biology**, **Physics**, and **Technology**, wh
 <a href="https://github.com/ricardoferreirax/NETPRATICE">
 <img src="https://raw.githubusercontent.com/ricardoferreirax/ricardoferreirax/main/netpractice.png" width="220">
 </a><br>
+  
 <b>NetPractice</b><br>
 <img src="https://img.shields.io/badge/42_Grade-100%2F100-brightgreen?style=for-the-badge"><br>
 <sub>Networking</sub>
